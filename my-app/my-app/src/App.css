@@ -1,0 +1,345 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+   font-family: 'poppins';
+}
+
+body {
+  font-family: 'poppins';
+  background: #f4f7fc;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.792), rgba(0, 0, 0, 0.879)), url('./assets/corridor.png');
+  background-size: cover;
+}
+
+.app {
+  display: flex;
+   font-family: 'poppins';
+}
+
+.sidebar {
+  border-right: 2px solid #ddd;
+  width: 250px;
+  border-radius: 20px;
+  height: 100vh;
+
+  
+  
+   font-family: 'poppins'; 
+}
+
+.sidebar h2 {
+  margin-bottom: 40px;
+   font-family: 'poppins';
+}
+
+.sidebar button {
+  padding: 15px 0;
+  cursor: pointer;
+   font-family: 'poppins';
+   /* width: 80%; */
+   gap: 100px;
+   align-items: center;
+   /* width: 90%; */
+}
+
+.sidebar button:hover {
+  background: lightblue;
+  
+  color: black;
+  padding: 15px 0;
+   font-family: 'poppins';
+   border-radius: 50px;
+   transition: all 0.3s ease;
+}
+
+.main-content {
+  flex: 1;
+  padding: 35px;
+   font-family: 'poppins';
+}
+
+.main-content h1 {
+  color: #123b70;
+  margin-bottom: 10px;
+}
+
+.main-content p {
+  margin-bottom: 25px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  width: 100%;
+  margin: 30px 0;
+  color: white;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  width: 100%;
+  box-shadow: 0 2px 8px #ddd;
+}
+
+.card h3 {
+  font-size: 15px;
+  color: #555;
+  margin-bottom: 15px;
+}
+
+.card h2 {
+  color: #123b70;
+}
+
+.logo{
+  width: 90px;
+  height: 80px;
+}
+
+.cards :hover {
+  transform: scale(1.1);
+  transition: all 0.8s ease;
+  cursor: pointer;
+}
+
+.login-container{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  color: white;
+}
+
+.login-container h2{
+  color: white;
+  margin-bottom: 20px;
+  font-size: 50px;
+  text-align: left;
+  justify-content: space-around;
+  justify-items: center;
+}
+/* 
+#login-form {
+  display: flex;
+  flex-direction: column;
+  /* width: 500px; 
+  padding: 20px;
+  justify-content: center;
+  border-radius: 10px;
+  margin-left: 200px;
+  gap: 10px;
+} */
+
+.login-button {
+  width: 100%;
+  align-items: left;
+}
+
+
+.login-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-family: 'poppins';
+  color: white;
+}
+
+.login-container h1 {
+  font-size: 30px;
+  margin-bottom: 35px;
+  color: white;
+}
+
+.login-container h2 {
+  font-size: 35px;
+  margin-bottom: 10px;
+  color: white;
+}
+
+.login-container p {
+  margin-bottom: 25px;
+  color: white;
+}
+
+.login-button {
+  background: white;
+  width: 400px;
+  padding: 35px;
+  border-radius: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.login-button input {
+  padding: 14px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  outline: none;
+  width: 100%;
+}
+
+.login-button input:focus {
+  border-color: #2476c5;
+}
+
+.login-button button {
+  padding: 14px;
+  background: #2476c5;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.login-button button:hover {
+  background: #153d67;
+}
+
+#username {
+  border-radius: 20px;
+}
+
+#patient-id {
+  border-radius: 20px;
+}
+
+.login-container,
+.app {
+  animation: fadeIn 1.2s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.sidebar nav {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.sidebar nav button {
+  align-items: center;
+  cursor: pointer;
+  border: none;
+  border-radius: 8px;
+}
+
+
+.patient-form {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  max-width: 500px;
+  box-shadow: 0 2px 10px #ddd;
+  margin-left: 150px;
+}
+
+.patient-form h2 {
+  color: #123b70;
+  margin-bottom: 25px;
+}
+
+.patient-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.patient-form label {
+  color: #333;
+}
+
+.patient-form input {
+  padding: 13px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+.patient-form button {
+  padding: 13px;
+  background: #2476c5;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.patient-form button:hover {
+  background: #153d67;
+}
+
+.patients-page {
+  padding: 30px;
+  background: #f4f7fc;
+  min-height: 100vh;
+}
+
+.patients-page h2 {
+  color: #123b63;
+  margin-bottom: 25px;
+}
+
+.patients-page table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.patients-page th {
+  background: #123b63;
+  color: white;
+  padding: 16px;
+  text-align: left;
+  gap: 5px;
+}
+
+.patients-page td {
+  padding: 16px;
+  border-bottom: 1px solid #eee;
+  color: #444;
+}
+
+.patients-page tr:hover {
+  background: #f5f8fc;
+}
+
+.patients-page button {
+  background: #dc3545;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.patients-page button:hover {
+  background: #b02a37;
+}
+
+.patients-page td button {
+  margin: 5px;
+  padding: 8px 12px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.patients-page td:last-child {
+  white-space: nowrap;
+}
